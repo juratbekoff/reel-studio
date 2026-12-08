@@ -1,0 +1,53 @@
+{
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "magnific"
+  ],
+  "permissions": {
+    "allow": [
+      "mcp__magnific",
+      "Bash(cd projects/*)",
+      "Bash(powershell -NoProfile -ExecutionPolicy Bypass -File setup/*)",
+      "Bash(bash setup/*)",
+      "Bash(./rs *)",
+      "Bash(node studio/tools/*)",
+      "Bash(node .claude/skills/*)",
+      "Bash(npx hyperframes *)",
+      "Bash(ffmpeg *)",
+      "Bash(ffprobe *)",
+      "Bash(git pull*)",
+      "Bash(git status*)",
+      "Bash(mkdir *)",
+      "Bash(cp *)",
+      "Bash(mv *)",
+      "Bash(ls *)",
+      "Read(./**)",
+      "Edit(./projects/**)",
+      "Edit(./styles/**)",
+      "Edit(./music/**)",
+      "Edit(./brand/**)",
+      "Write(./projects/**)",
+      "Write(./styles/**)",
+      "Write(./music/**)",
+      "Write(./brand/**)",
+      "Write(./exports/**)",
+      "Write(./references/**)"
+    ],
+    "ask": [
+      "mcp__magnific__trash_purge",
+      "mcp__magnific__creations_trash",
+      "mcp__magnific__projects_share",
+      "mcp__magnific__projects_share_role",
+      "mcp__magnific__spaces_share_update",
+      "mcp__magnific__spaces_share_invite_link",
+      "mcp__magnific__library_share",
+      "mcp__magnific__flows_share",
+      "mcp__magnific__folders_delete",
+      "mcp__magnific__rewards_redeem"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Bash(cat .env*)"
+    ]
+  }
+}

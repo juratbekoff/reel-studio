@@ -1,0 +1,12 @@
+{
+  "name": "reel-studio-engine",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.19.0" },
+  "scripts": {
+    "doctor": "node tools/check.mjs"
+  },
+  "dependencies": {
+    "hyperframes": "^0.10.23"
+  }
+}

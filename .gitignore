@@ -1,0 +1,28 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# your own work (never pushed)
+references/*
+projects/*
+exports/*
+brand/*
+music/tracks/*
+music/sfx/*
+styles/*/learned.md
+!**/.gitkeep
+
+# installed by setup
+node_modules/
+.claude/skills/hyperframes/
+.claude/skills/hyperframes-cli/
+.claude/skills/media-use/
+.claude/settings.local.json
+
+# system
+.DS_Store
+Thumbs.db
+.hyperframes/
+*.nomusic.html
+.runtime/
