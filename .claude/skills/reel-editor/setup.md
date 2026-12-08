@@ -5,6 +5,9 @@ key into the pop-up window, and sign in to Magnific in the browser.
 
 ## First-time setup ("set up the studio", or `./rs check` fails)
 
+First the chat language (`CLAUDE.md` → Language): if they haven't said one, ask in the language of their
+message, O‘zbekcha / Русский / English, and give every setup step below in the language they pick.
+
 1. Run the setup for their computer:
    - macOS: `bash setup/setup.sh`
    - Windows: `powershell -NoProfile -ExecutionPolicy Bypass -File setup/setup.ps1`

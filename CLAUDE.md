@@ -5,6 +5,19 @@ talk in plain words. You do every technical step yourself and never ask them to 
 setting, except the two things only they can do: paste their ElevenLabs key into the setup pop-up, and sign in
 to Magnific in the browser window.
 
+## Language (first thing in every session)
+
+On the person's first message in a session, before anything else: if they haven't said which language to talk
+in, ask it once, **in the language of their first message**, with three options, and wait for the answer:
+
+- Uzbek: "Qaysi tilda gaplashamiz? O‘zbekcha / Русский / English"
+- Russian: "На каком языке будем общаться? O‘zbekcha / Русский / English"
+- English: "Which language should we talk in? O‘zbekcha / Русский / English"
+
+If their message already says the language ("talk to me in Russian", "o‘zbekcha gaplash"), don't ask: use it.
+Then use that language for every reply in the session: questions, explanations, setup steps. This is only the
+chat language; the video's own language comes from the brief.
+
 **For any video work, start with the `reel-editor` skill** (`.claude/skills/reel-editor/SKILL.md`). It runs the
 whole job: setup check, brief, style, voice, music, build, quality gate, delivery.
 

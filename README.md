@@ -20,10 +20,12 @@ Then:
 2. Paste this message and send it:
 
    > I want to install Reel Studio from https://github.com/juratbekoff/reel-studio.
+   > If I haven't said which language to talk in, first ask me in the language of this message: O‘zbekcha, Русский or English.
    > If I haven't said which folder to put it in, first ask me (suggest Documents or Desktop) and wait for my answer.
    > Then download it into that folder, open it, and set up the studio.
 
-3. Claude asks where to put the studio. Answer in plain words, e.g. "Documents".
+3. Claude asks which language to talk in (O‘zbekcha / Русский / English) and where to put the studio.
+   Answer in plain words, e.g. "O‘zbekcha, Documents".
 4. Click **Allow** when Claude asks to run things.
 5. A small window asks for your **ElevenLabs key**:
    elevenlabs.io → **Developers** (bottom left) → **API Keys** → **Create key** → **Copy**, then paste it into the
