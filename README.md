@@ -20,7 +20,7 @@ Then:
 2. Pick a folder for the studio (e.g. *Documents*).
 3. Paste this message and send it:
 
-   > Download https://github.com/REPLACE-ME/reel-studio into this folder, open it, and set up the studio.
+   > Download https://github.com/juratbekoff/reel-studio into this folder, open it, and set up the studio.
 
 4. Click **Allow** when Claude asks to run things.
 5. A small window asks for your **ElevenLabs key**:
