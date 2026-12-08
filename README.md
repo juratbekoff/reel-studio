@@ -17,11 +17,13 @@ You need:
 Then:
 
 1. Open the Claude app and go to the **Code** tab.
-2. Pick a folder for the studio (e.g. *Documents*).
-3. Paste this message and send it:
+2. Paste this message and send it:
 
-   > Download https://github.com/juratbekoff/reel-studio into this folder, open it, and set up the studio.
+   > I want to install Reel Studio from https://github.com/juratbekoff/reel-studio.
+   > If I haven't said which folder to put it in, first ask me (suggest Documents or Desktop) and wait for my answer.
+   > Then download it into that folder, open it, and set up the studio.
 
+3. Claude asks where to put the studio. Answer in plain words, e.g. "Documents".
 4. Click **Allow** when Claude asks to run things.
 5. A small window asks for your **ElevenLabs key**:
    elevenlabs.io → **Developers** (bottom left) → **API Keys** → **Create key** → **Copy**, then paste it into the
